@@ -23,14 +23,12 @@ Java and Spring Boot on the backend, TypeScript for tooling and bots, Python and
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=altmemy&theme=github_dark">
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=altmemy&theme=github" alt="GitHub stats">
-  </picture>
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=altmemy&theme=github_dark">
     <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=altmemy&theme=github" alt="Most used languages">
   </picture>
 </p>
+
+<a href="https://github.com/altmemy"><img src="https://ghchart.rshah.org/altmemy" alt="Contribution calendar" width="100%"></a>
 
 ---
 
