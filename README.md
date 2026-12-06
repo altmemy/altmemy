@@ -1,13 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Mushtak Altmemy · مشتاق التميمي — Software developer · مطور برمجيات">
+  <img src="assets/header-light.svg" width="100%" alt="Mushtak Altmemy, software developer">
 </picture>
 
 I build backend services, mobile apps, and the tooling around them. I work independently and like to own a product end to end: the idea, the interface, the apps, and the servers they run on. These days, most of my time goes into Ghurar, an app for reading classical Arabic poetry.
 
-<p dir="rtl" lang="ar">أبني الأنظمة الخلفية وتطبيقات الجوال والأدوات المساندة لها. أعمل مستقلا، وأحب أن أتولى المنتج من أوله إلى آخره: الفكرة والواجهة والتطبيقات والخوادم التي تعمل عليها. وأمضي معظم وقتي هذه الأيام في تطوير «غُرَر»، تطبيق لقراءة الشعر العربي الكلاسيكي.</p>
-
-## Ghurar · غُرَر
+## Ghurar
 
 <a href="https://ghurar.app"><img src="assets/ghurar.png" width="96" height="96" align="right" alt="Ghurar app icon"></a>
 
@@ -17,7 +15,7 @@ I build all of it myself: the product and design, the iOS and Android apps, the 
 
 [App Store](https://apps.apple.com/app/id6778521798) · [Google Play](https://play.google.com/store/apps/details?id=dev.s4j.ghurar) · [ghurar.app](https://ghurar.app) · [@Ghurarapp](https://x.com/Ghurarapp)
 
-## Lubab · لُباب
+## Lubab
 
 <a href="https://lubab.io"><img src="assets/lubab.png" width="96" height="96" align="right" alt="Lubab app icon"></a>
 
@@ -59,6 +57,6 @@ Like Ghurar, it's built on Kotlin Multiplatform, with SwiftUI on iOS and Jetpack
 
 ## Elsewhere
 
-On Telegram I run [Programmers' Coffee (قهوة مبرمجين)](https://t.me/codei8), an Arabic tech channel with more than 14,000 subscribers.
+On Telegram I run [Programmers' Coffee](https://t.me/codei8), an Arabic tech channel with more than 14,000 subscribers.
 
 [X](https://x.com/altmemy199) · [LinkedIn](https://www.linkedin.com/in/altmemy/) · [Instagram](https://www.instagram.com/altmemy199/) · [Telegram](https://t.me/altmemy19)
