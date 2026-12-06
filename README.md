@@ -1,36 +1,54 @@
-# Mushtak Altmemy
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Mushtak Altmemy · مشتاق التميمي — Software developer · مطور برمجيات">
+</picture>
 
-Software developer. I build backend services and the tooling around them — editor extensions, project templates, deployment scripts, and chat bots.
+I build backend services, mobile apps, and the tooling around them. I work independently and like to own a product end to end: the idea, the interface, the apps, and the servers they run on. These days, most of my time goes into Ghurar, an app for reading classical Arabic poetry.
 
-[Twitter](https://twitter.com/altmemy199) · [LinkedIn](https://www.linkedin.com/in/altmemy/)
+<p dir="rtl" lang="ar">أبني الأنظمة الخلفية وتطبيقات الجوال والأدوات المساندة لها. أعمل مستقلا، وأحب أن أتولى المنتج من أوله إلى آخره: الفكرة والواجهة والتطبيقات والخوادم التي تعمل عليها. وأمضي معظم وقتي هذه الأيام في تطوير «غُرَر»، تطبيق لقراءة الشعر العربي الكلاسيكي.</p>
 
-Most of what I write falls into two buckets: developer tools and automation. Two of my extensions are on the VS Code Marketplace — one scaffolds Spring Boot projects, the other tracks how much of your coding time is AI-assisted. The rest is group-management bots for WhatsApp and Telegram, deployment tooling, and project templates for Claude Code. The exception is [Ghurar](https://ghurar.app), a classical Arabic poetry app for iPhone and Android. I usually ship in both English and Arabic.
+## Ghurar · غُرَر
 
-## Selected work
+<a href="https://ghurar.app"><img src="assets/ghurar.png" width="96" height="96" align="right" alt="Ghurar app icon"></a>
 
-| Project | What it is |
-|---|---|
-| [Ghurar](https://ghurar.app) | Classical Arabic poetry anthology for iPhone and Android — 1,663 poets across four eras, close to a million verses, browsable by meter, rhyme, and theme. |
-| [claude-code-templates](https://github.com/altmemy/claude-code-templates) | Project templates for Claude Code (Next.js, Spring Boot, Flutter), each bundling preconfigured agents, skills, rules, and hooks. Docs in English and Arabic. |
-| [spring-project-boilerplate](https://github.com/altmemy/spring-project-boilerplate) | VS Code extension that scaffolds a Spring Boot project structure and generates the full CRUD stack from an entity. On the [Marketplace](https://marketplace.visualstudio.com/items?itemName=altmemy.spring-project-boilerplate). |
-| [wwebjs-pro-bot](https://github.com/altmemy/wwebjs-pro-bot) | WhatsApp group-management bot in TypeScript: command framework, smart auto-reply, analytics, English/Arabic i18n. |
-| [admin-bot](https://github.com/altmemy/admin-bot) | Telegram moderation bot in async Python — warnings, anti-spam, scheduled announcements, optional AI-powered replies. |
-| [humanai-tracker](https://github.com/altmemy/humanai-tracker) | VS Code extension that tracks how your coding time splits between hand-written and AI-assisted code. On the [Marketplace](https://marketplace.visualstudio.com/items?itemName=altmemy.humanai-tracker). |
-| [scripts](https://github.com/altmemy/scripts) | Zero-downtime blue-green deployment script for Next.js, with health checks and automatic rollback. |
+A digital anthology of classical Arabic poetry, from pre-Islamic times to the modern era: more than 158,000 poems by over 5,000 poets. You can browse by poet, era, meter, rhyme, or theme; search the full text; and memorize what you love with spaced repetition. It's free to read on iPhone, iPad, Android, and the web.
 
-## Day to day
+I build all of it myself: the product and design, the iOS and Android apps, the website, the text pipeline, and the backend. The apps share a Kotlin Multiplatform core, with SwiftUI on iOS and Jetpack Compose on Android.
 
-Java and Spring Boot on the backend, TypeScript for tooling and bots, Python and shell where they fit better. Postgres, MySQL, Docker.
+[App Store](https://apps.apple.com/app/id6778521798) · [Google Play](https://play.google.com/store/apps/details?id=dev.s4j.ghurar) · [ghurar.app](https://ghurar.app) · [@Ghurarapp](https://x.com/Ghurarapp)
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=altmemy&theme=github_dark">
-    <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=altmemy&theme=github" alt="Most used languages">
-  </picture>
-</p>
+## Running in production
 
-<a href="https://github.com/altmemy"><img src="https://ghchart.rshah.org/altmemy" alt="Contribution calendar" width="100%"></a>
+**Telegram admin bot.** Moderation for Telegram groups: warnings, mutes, bans, anti-spam, and flood control. New members accept the rules before they can post, admins can broadcast to all their groups at once, and the admin panel opens inside Telegram as a Mini App. It supports nine languages and has more than 1,200 users.<br>
+<sub>TypeScript · grammY · React · SQLite · Docker · private repository</sub>
 
----
+**Self-hosted platform.** The server my projects run on, managed end to end with Ansible: Docker Compose services behind a tunnel and a reverse proxy, isolation between projects, PostgreSQL with encrypted off-site backups and regular restore drills, and monitoring with alerts.<br>
+<sub>Ansible · Docker · PostgreSQL · private repository</sub>
 
-If one of these projects is useful to you, or you just want to talk shop, I'm easiest to reach on [Twitter](https://twitter.com/altmemy199) or [LinkedIn](https://www.linkedin.com/in/altmemy/).
+## Open source
+
+**[claude-code-templates](https://github.com/altmemy/claude-code-templates).** Project templates for Claude Code, covering web, backend, and mobile apps. Each comes set up with seven agents, five skills, five rules, and four hooks, with docs in English and Arabic.<br>
+<sub>Next.js · Spring Boot · Flutter</sub>
+
+**[Spring Project Boilerplate](https://github.com/altmemy/spring-project-boilerplate).** A VS Code extension that scaffolds a Spring Boot project and turns an entity into a full CRUD stack, with the repository, service, and controller wired together.<br>
+<sub>TypeScript · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=altmemy.spring-project-boilerplate)</sub>
+
+**[HumanAI Tracker](https://github.com/altmemy/humanai-tracker).** A VS Code extension that shows how your coding time splits between writing code yourself and writing it with AI assistance.<br>
+<sub>TypeScript · [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=altmemy.humanai-tracker)</sub>
+
+## Toolbox
+
+<table>
+  <tr><td><b>Languages</b></td><td>Kotlin · Swift · TypeScript · Java · Python</td></tr>
+  <tr><td><b>Mobile</b></td><td>Kotlin Multiplatform · SwiftUI · Jetpack Compose</td></tr>
+  <tr><td><b>Backend</b></td><td>Spring Boot · PostgreSQL · Supabase</td></tr>
+  <tr><td><b>Web</b></td><td>Next.js · React · Cloudflare Workers</td></tr>
+  <tr><td><b>Infrastructure</b></td><td>Docker · Ansible · Cloudflare</td></tr>
+  <tr><td><b>AI</b></td><td>Claude API · OpenAI API</td></tr>
+</table>
+
+## Elsewhere
+
+On Telegram I run [Programmers' Coffee (قهوة مبرمجين)](https://t.me/codei8), an Arabic tech channel with more than 14,000 subscribers.
+
+[X](https://x.com/altmemy199) · [LinkedIn](https://www.linkedin.com/in/altmemy/) · [Instagram](https://www.instagram.com/altmemy199/) · [Telegram](https://t.me/altmemy19)
