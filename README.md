@@ -17,6 +17,16 @@ I build all of it myself: the product and design, the iOS and Android apps, the 
 
 [App Store](https://apps.apple.com/app/id6778521798) · [Google Play](https://play.google.com/store/apps/details?id=dev.s4j.ghurar) · [ghurar.app](https://ghurar.app) · [@Ghurarapp](https://x.com/Ghurarapp)
 
+## Lubab · لُباب
+
+<a href="https://lubab.io"><img src="assets/lubab.png" width="96" height="96" align="right" alt="Lubab app icon"></a>
+
+A calmer plan for your day. Lubab plans around what's already decided, like lectures, shifts, and rotating rotas, then helps you fit your tasks into the hours that are actually left. When the day runs away from you, Rescue Mode shows a lighter version of it and explains every change, and nothing moves until you approve it. Focus sessions block the apps that distract you, and an AI assistant turns a photo of a timetable, a PDF, or a voice note into draft tasks for you to review. It's written in Arabic and English, with a choice of the Gregorian or Hijri (Umm al-Qura) calendar.
+
+Like Ghurar, it's built on Kotlin Multiplatform, with SwiftUI on iOS and Jetpack Compose on Android, and Supabase behind it. Coming soon to the App Store and Google Play.
+
+[lubab.io](https://lubab.io)
+
 ## Running in production
 
 **Telegram admin bot.** Moderation for Telegram groups: warnings, mutes, bans, anti-spam, and flood control. New members accept the rules before they can post, admins can broadcast to all their groups at once, and the admin panel opens inside Telegram as a Mini App. It supports nine languages and has more than 1,200 users.<br>
